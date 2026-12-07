@@ -1,0 +1,15 @@
+{
+  "name": "super-delivery",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.5",
+  "scripts": {
+    "dev:api": "pnpm --filter @super-delivery/api start:dev",
+    "dev:web": "pnpm --filter @super-delivery/web dev",
+    "build:api": "pnpm --filter @super-delivery/api build",
+    "build:web": "pnpm --filter @super-delivery/web build",
+    "doctor": "bash scripts/doctor.sh",
+    "build:android": "bash scripts/bootstrap-mobile.sh"
+  },
+  "devDependencies": {}
+}

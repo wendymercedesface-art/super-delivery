@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  --ink: #17251f;
+  --muted: #65736c;
+  --green: #176b4b;
+  --green-dark: #104c37;
+  --surface: #f4f7f4;
+  --line: #e1e9e3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.page { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+.topbar {
+  min-height: 76px; display: flex; align-items: center;
+  justify-content: space-between; border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .04em; }
+.brand-mark {
+  display: grid; place-items: center; width: 34px; height: 34px;
+  border-radius: 11px; background: var(--green); color: white;
+}
+.country { color: var(--muted); font-size: 13px; }
+.hero {
+  margin-top: 54px; padding: 58px 28px; border-radius: 26px;
+  background: linear-gradient(135deg, #eaf5ed, #f6f8ee);
+}
+.eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .14em; }
+h1 { max-width: 650px; margin: 12px 0; font-size: clamp(38px, 7vw, 64px); line-height: 1.04; }
+.intro { color: var(--muted); font-size: 18px; }
+.search {
+  display: flex; gap: 12px; align-items: center; max-width: 650px;
+  margin-top: 30px; padding: 8px 8px 8px 16px; border: 1px solid var(--line);
+  border-radius: 14px; background: white;
+}
+.search input { flex: 1; min-width: 0; border: 0; outline: 0; font-size: 15px; }
+.search button {
+  border: 0; border-radius: 10px; padding: 13px 20px;
+  color: white; background: var(--green); font-weight: 700;
+}
+.section { padding: 42px 0; }
+h2 { font-size: 24px; }
+.categories { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.category {
+  display: flex; flex-direction: column; gap: 12px; padding: 22px;
+  border: 1px solid var(--line); border-radius: 16px; background: white;
+}
+.category-icon { color: var(--green); font-size: 25px; }
+footer { padding: 28px 0; color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); }
+@media (max-width: 620px) {
+  .page { padding: 0 16px; }
+  .hero { margin-top: 24px; padding: 34px 20px; }
+  .categories { grid-template-columns: repeat(2, 1fr); }
+  .country { font-size: 11px; }
+  .search button { padding: 12px; }
+}
