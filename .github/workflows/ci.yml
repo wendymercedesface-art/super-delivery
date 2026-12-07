@@ -43,6 +43,9 @@ jobs:
           if [ ! -d android ]; then
             flutter create --platforms=android --org com.superdelivery --project-name super_delivery .
           fi
+      - name: Configure SUPER DELIVERY branding
+        working-directory: apps/mobile
+        run: python3 ../../scripts/configure-android.py .
       - name: Install Flutter dependencies
         working-directory: apps/mobile
         run: flutter pub get
